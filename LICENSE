@@ -1,0 +1,44 @@
+MIT License
+
+Copyright (c) 2026 GA17-LHY
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Third-party components
+======================
+
+This repository's own source code (lib/, blender/, scripts/, tests/, docs/) is
+licensed under the MIT License above.
+
+The bundled node_modules/ directory contains third-party packages that are
+distributed under their own licenses. All 24 packages bundled in the shipped
+package declare the MIT license, and each package ships its own LICENSE file
+inside node_modules/. Their copyright notices and license texts travel with the
+package and must be kept intact. If you add dependencies, re-check this: a
+copyleft (GPL/AGPL) dependency would change what you are allowed to redistribute.
+
+The MMD Tools extension (bl_ext.blender_org.mmd_tools) is NOT bundled; it is an
+optional third-party dependency installed separately by the user, under its own
+license (GPL).
+
+"Blender" is a trademark of the Blender Foundation. This project is an
+independent add-on for Blender; it is not published by, affiliated with, or
+endorsed by the Blender Foundation.
