@@ -8,7 +8,7 @@
 到 [**Releases**](https://github.com/GA17-LHY/dsh-blender-helper/releases) 下载**最新版**（当前 **v0.2.5**）：
 
 - 文件：`Blender-helper-plugin-v0.2.5-win.zip`
-- SHA256：`77EEABF79D3DF2AE720DA25814774460750B9C7EF9B36DC11F00B6BF975F69FA`
+- SHA256：`F46FEF83E993EFB79BFA0E4A7E1F00F196F01C23C5C81B03735789C7CA579AE0`
 
 ```powershell
 Get-FileHash .\Blender-helper-plugin-v0.2.5-win.zip -Algorithm SHA256
